@@ -1,0 +1,23 @@
+# Environments
+venv/
+env/
+.env
+
+# Python byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Models (Do not commit large files)
+data/
+models/
+
+# LaTeX generated files
+*.pdf
+*.aux
+*.log
+*.out
+*.tex
+
+# OS Specific
+.DS_Store
